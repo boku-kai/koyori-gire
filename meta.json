@@ -1,0 +1,43 @@
+{
+ "id": "w132",
+ "repo": "koyori-gire",
+ "repository": "https://github.com/boku-kai/koyori-gire",
+ "title": "紙撚切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1179359",
+   "title": "複製本 (1932 年)",
+   "year": 1932,
+   "source": "https://dl.ndl.go.jp/pid/1179359",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1179359/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1179359/images/018.jpg",
+     "thumb": "ndl/1179359/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/1179359/R0000018",
+     "width": 4120,
+     "height": 5168,
+     "rect": [
+      946,
+      1036,
+      2160,
+      3153
+     ]
+    }
+   ]
+  }
+ ]
+}
